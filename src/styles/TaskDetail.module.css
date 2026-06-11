@@ -1,0 +1,149 @@
+.container {
+  padding: 3rem;
+  max-width: 800px;
+  margin: 0 auto;
+  height: 100%;
+  overflow-y: auto;
+}
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.emptyIcon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.header {
+  margin-bottom: 2rem;
+}
+
+.statusRow {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.4rem 1rem;
+  border-radius: 30px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  cursor: help;
+  transition: transform 0.2s;
+}
+
+.statusBadge:hover {
+  transform: translateY(-2px);
+}
+
+.helpTooltip {
+  padding: 0.25rem;
+}
+
+.helpTooltip strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  color: #fff;
+}
+
+.helpTooltip p {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: #ccc;
+}
+
+.todo { background-color: #e9ecef; color: #495057; border: 1px solid #dee2e6; }
+.in-progress { background-color: #fff3cd; color: #856404; border: 1px solid #ffeeba; }
+.done { background-color: #d4edda; color: #155724; border: 1px solid #c3e6cb; }
+
+@media (prefers-color-scheme: dark) {
+  .todo { background-color: #2b2b2b; color: #ced4da; border-color: #444; }
+  .in-progress { background-color: #3d351a; color: #ffeeba; border-color: #5a4b1e; }
+  .done { background-color: #1a2e1d; color: #c3e6cb; border-color: #2e4d34; }
+}
+
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.metaSection {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--border-color);
+  color: var(--text-muted);
+}
+
+.metaItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.descriptionSection h3 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.description {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: var(--foreground);
+  margin-bottom: 3rem;
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+}
+
+.primaryButton {
+  padding: 0.75rem 1.5rem;
+  background-color: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.primaryButton:hover {
+  background-color: var(--primary-hover);
+}
+
+.secondaryButton {
+  padding: 0.75rem 1.5rem;
+  background-color: transparent;
+  color: var(--foreground);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.secondaryButton:hover {
+  background-color: var(--sidebar-bg);
+}
